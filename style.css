@@ -148,6 +148,10 @@ p { margin: 0 0 14px; }
 
 .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 36px; }
 
+figure.photo { margin: 32px 0 0; }
+figure.photo img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--line); }
+figure.photo figcaption { margin-top: 8px; font-size: 14px; color: var(--muted); }
+
 .media-item { background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 20px; }
 .media-item .outlet { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 600; margin-bottom: 4px; }
 .media-item .headline { font-family: var(--serif); font-size: 19px; font-weight: 600; margin-bottom: 6px; }
